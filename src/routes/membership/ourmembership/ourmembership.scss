@@ -1,0 +1,113 @@
+@use "../../../scss/main.scss" as *;
+@use "../../../scss/font/font.scss" as *;
+@use "../../../scss/theme/theme.scss" as *;
+@use "../../../scss/typography/typography.scss" as *;
+
+.ourmembership {
+  padding: 147px 0 120px;
+  position: relative;
+  @media (max-width: 1024px) {
+    padding: 120px 0 100px;
+  }
+  @media (max-width: 768px) {
+    padding: 100px 0 80px;
+  }
+  @media (max-width: 600px) {
+    padding: 40px 0 40px;
+  }
+  &::before {
+    position: absolute;
+    top: 150px;
+    content: "";
+    left: 0;
+    background-image: url(../../../assets/images/design.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 121px;
+    height: 172px;
+    @media (max-width: 768px) {
+      width: 89px;
+      height: 140px;
+    }
+    @media (max-width: 600px) {
+      display: none;
+    }
+  }
+  .green-vector {
+    background-image: url(../../../assets/images/green-vector.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 85px;
+    height: 85px;
+    position: absolute;
+    bottom: 62px;
+    right: 54px;
+    @media (max-width: 768px) {
+      width: 60px;
+      height: 60px;
+      bottom: 30px;
+      right: 60px;
+    }
+    @media (max-width: 600px){
+      display: none;
+
+    }
+  }
+  .container {
+    max-width: 1210px;
+    width: 100%;
+    padding: 0 20px;
+    margin: 0 auto;
+    .text-box-alignment {
+      display: flex;
+      justify-content: center;
+      .text-box {
+        max-width: 664px;
+        @media (max-width: 768px) {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          flex-direction: column;
+        }
+        h1 {
+          font-family: Marcellus-Regular;
+          @include font56;
+          font-weight: 400;
+          letter-spacing: -1.12px;
+          color: $black200;
+          margin: 0 0 20px;
+          text-align: center;
+          @media (max-width: 1024px) {
+            @include font50;
+            letter-spacing: -1.12px;
+          }
+          @media (max-width: 768px) {
+            @include font40;
+          }
+          @media (max-width: 600px) {
+            @include font24;
+            margin: 0 0 10px;
+          }
+        }
+        p {
+          @include font16;
+          line-height: 24px;
+          font-family: inter-primary;
+          font-weight: 400;
+          color: $grey;
+          text-align: center;
+          @media (max-width: 1024px) {
+            @include font14;
+          }
+          @media (max-width: 768px) {
+            max-width: 380px;
+          }
+          @media (max-width: 600px){
+            @include font12;
+            max-width: 330px;
+           }
+        }
+      }
+    }
+  }
+}

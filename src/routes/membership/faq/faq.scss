@@ -1,0 +1,128 @@
+@use "../../../scss/main.scss" as *;
+@use "../../../scss/font/font.scss" as *;
+@use "../../../scss/theme/theme.scss" as *;
+@use "../../../scss/typography/typography.scss" as *;
+
+.faq {
+  padding: 0 0 120px;
+  @media(max-width:600px){
+    padding: 0 0 40px;
+  }
+  .container {
+    max-width: 1210px;
+    padding: 0 20px;
+    margin: 0 auto;
+    .page-title {
+      padding-bottom: 60px;
+      padding-top: 80px;
+      @media (max-width: 1024px) {
+        padding-bottom: 40px;
+        padding-top: 40px;
+      }
+      h1 {
+        font-family: Marcellus-Regular;
+        @include font40;
+        font-weight: 400;
+        color: $black200;
+        text-align: center;
+        @media (max-width: 768px) {
+          @include font30;
+        }
+      }
+    }
+    .faq-section-text-alignment {
+      display: flex;
+      justify-content: center;
+      .faq-section-box {
+        width: 775px;
+        @media (max-width: 768px) {
+          width: 600px;
+        }
+        @media (max-width: 600px) {
+          width: 500px;
+        }
+        .main-background {
+          background-color: $white400;
+          margin-bottom: 8px;
+          border-radius: 20px;
+          transition: 0.4s ease-in-out;
+          .question-grid {
+            display: grid;
+            grid-template-columns: 1fr 20px;
+            gap: 0 20px;
+            padding: 40px;
+            background-color: $white400;
+            @media (max-width: 1024px) {
+              padding: 30px;
+            }
+            @media (max-width: 600px) {
+              padding: 20px;
+            }
+            .question-grid-items {
+              p {
+                @include font18;
+                font-family: inter-primary;
+                font-weight: 700;
+                color: $black200;
+                @media (max-width: 768px) {
+                  @include font14;
+                }
+                @media (max-width: 600px) {
+                  @include font12;
+                  line-height: 16px;
+                }
+              }
+            }
+            .question-grid-items {
+              @media (max-width: 600px) {
+                line-height: 16px;
+              }
+              img {
+                max-width: 100%;
+                cursor: pointer;
+                @media (max-width: 600px) {
+                height: 16px;
+                width: 16px;
+              }
+              }
+            }
+          }
+
+          .text-style {
+            padding: 0 40px;
+            p {
+              @include font16;
+              font-family: inter-primary;
+              font-weight: 400;
+              padding-bottom: 40px;
+              color: $black200;
+              @media (max-width: 1024px) {
+                padding-bottom: 30px;
+              }
+              @media (max-width: 768px) {
+                @include font14;
+              }
+              @media (max-width: 600px) {
+                @include font12;
+                line-height: 16px;
+              }
+            }
+          }
+          .text-hidden {
+            overflow: hidden;
+            transition: 0.4s ease-in-out;
+            transform: translateY(0px);
+            max-height: 0;
+          }
+        }
+        .main-background:hover {
+          .text-hidden {
+            max-height: 150px;
+            transform: translateY(5px);
+            transition: 0.4s ease-in-out;
+          }
+        }
+      }
+    }
+  }
+}

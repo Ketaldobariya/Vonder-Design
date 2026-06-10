@@ -1,0 +1,41 @@
+@use "../../../scss/main.scss" as *;
+@use "../../../scss/font/font.scss" as *;
+@use "../../../scss/theme/theme.scss" as *;
+@use "../../../scss/typography/typography.scss" as *;
+
+.galleryview {
+  max-width: 100%;
+  padding-bottom: 10px;
+  border: 1px solid $white200;
+  position: relative;
+  &::before {
+    position: absolute;
+    content: "";
+    background-image: url(../../../assets/images/round-vector.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    top: -25%;
+    left: 450px;
+    width: 189px;
+    z-index: -1;
+    height: 189px;}
+    .images {
+      .galary-flex {
+        display: flex;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        overflow-y: hidden;
+        .galary-view-img {
+          max-width: 360px;
+          margin-right: 8px;
+        //   user-select: none;
+          img {
+            width: 360px;
+            height: 320px;
+            object-fit: cover;
+          }
+        }
+      }
+    }
+  }
+

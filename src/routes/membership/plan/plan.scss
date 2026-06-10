@@ -1,0 +1,172 @@
+@use "../../../scss/main.scss" as *;
+@use "../../../scss/font/font.scss" as *;
+@use "../../../scss/theme/theme.scss" as *;
+@use "../../../scss/typography/typography.scss" as *;
+
+section {
+  
+
+  .plan-container {
+    max-width: 1210px;
+    padding: 0 20px;
+    margin: 0 auto;
+    .plan-main-grid {
+      display: grid;
+      grid-template-columns: 370px 1fr;
+      gap: 0 20px;
+      justify-content: space-between;
+      @media (max-width: 768px) {
+        grid-template-columns: 285px 1fr;
+        gap: 10px;
+      }
+      @media (max-width: 600px) {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .plan-main-grid-items {
+        display: block;
+        .vonder-alignment {
+          padding: 40px 0 32px;
+          border-bottom: 1px solid $white300;
+          height: 160.67px;
+          display: flex;
+          align-items: center;
+          @media (max-width: 1024px) {
+            height: 132.67px;
+          }
+          @media (max-width: 768px) {
+            padding: 20px 0;
+            height: 80.67px;
+          }
+          img {
+            max-width: 100%;
+          }
+        }
+        .plan-list-alignment {
+          padding: 32px 0;
+          @media (max-width: 768px) {
+            padding: 20px 0;
+          }
+          .text-alignment {
+            display: flex;
+            align-items: center;
+            padding-bottom: 32px;
+            @media (max-width: 600px) {
+              padding-bottom: 20px;
+            }
+            div {
+              cursor: pointer;
+              img {
+                max-width: 100%;
+                @media (max-width: 768px) {
+                  height: 20px;
+                  width: 20px;
+                }
+              }
+            }
+            div {
+              cursor: pointer;
+              span {
+                font-family: inter-primary;
+                font-weight: 400;
+                @include font18;
+                padding-left: 16px;
+                cursor: pointer;
+                @media (max-width: 1024px) {
+                  @include font16;
+                }
+                @media (max-width: 600px) {
+                  @include font12;
+                }
+              }
+            }
+          }
+        }
+      }
+      .plan-main-grid-items {
+        .child-grid {
+          display: grid;
+          grid-template-columns: repeat(3, 1fr);
+          gap: 0 20px;
+          justify-content: space-between;
+          @media (max-width: 768px) {
+            gap: 10px;
+          }
+
+          .child-grid-items {
+            background-color: $white400;
+            border-radius: 16px;
+            .card-title-alignment {
+              padding: 40px 0 32px;
+              border-bottom: 1px solid $white300;
+              @media (max-width: 768px) {
+                padding: 20px 0;
+              }
+              .card-title {
+                height: 88px;
+                display: flex;
+                align-items: center;
+                @media (max-width: 1024px) {
+                  height: 60px;
+                }
+                @media (max-width: 768px) {
+                  height: 40px;
+                }
+                h1 {
+                  @include font20;
+                  font-family: inter-primary;
+                  color: $black200;
+                  font-weight: 700;
+                  width: 100%;
+                  text-align: center;
+                  @media (max-width: 1024px) {
+                    @include font18;
+                  }
+                  @media (max-width: 768px) {
+                    @include font16;
+                  }
+                  @media (max-width: 600px) {
+                    @include font14;
+                  }
+                }
+              }
+            }
+            .true-false-alignment {
+              padding: 32px 0;
+              @media (max-width: 768px) {
+                padding: 20px 0;
+              }
+              .icon-alignment {
+                display: flex;
+                align-items: center;
+                height: 59px;
+                justify-content: center;
+                padding-bottom: 32px;
+                unicode-bidi: isolate;
+                @media (max-width: 600px) {
+                  padding-bottom: 20px;
+                  height: 44px;
+                }
+                img {
+                  max-width: 100%;
+                  @media (max-width: 768px) {
+                    width: 15px;
+                    height: 15px;
+                  }
+                }
+              }
+            }
+          }
+          .pink {
+            background-color: $pink10;
+          }
+        }
+      }
+    }
+  }
+}
+.plan {
+    @media (max-width: 320px) {
+      display: none;
+    }
+  }
