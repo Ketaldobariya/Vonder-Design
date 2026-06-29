@@ -1,14 +1,10 @@
 import './App.css';
-import HomePage from './routes/homePage';
-import LocationPage from './routes/locationPage';
-import Membership from './routes/membership';
+import Routing from './routes';
 
 function App() {
   return (
     <div>
-      <HomePage/>
-      {/* <LocationPage/> */}
-      {/* <Membership/> */}
+      <Routing/>
     </div>
   );
 }

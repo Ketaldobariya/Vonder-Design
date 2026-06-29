@@ -6,36 +6,36 @@ export default function Header() {
     <header>
       <div className="header">
         <div className="header-alignment">
-          <div className="logo-alignment">
+          <a href="/" className="logo-alignment">
             <img src={logo} alt="logo" />
-          </div>
+          </a>
           <div className="menu">
             <nav>
               <ul>
                 <li>
                   <span>
-                    <a className="a" href="#" aria-label="">
+                    <a className="a" href="/location" aria-label="header">
                       Locations
                     </a>
                   </span>
                 </li>
                 <li>
                   <span>
-                    <a  className="a" href="#" aria-label="">
+                    <a  className="a" href="membership" aria-label="">
                       Memberships
                     </a>
                   </span>
                 </li>
                 <li>
                   <span>
-                    <a  className="a" href="#" aria-label="">
+                    <a  className="a" href="/hotel" aria-label="">
                       Hotels
                     </a>
                   </span>
                 </li>
                 <li className="list">
                   <span>
-                    <a  className="a" href="#" aria-label="">
+                    <a  className="a" href="/sustainability" aria-label="">
                       Sustainability
                     </a>
                   </span>
